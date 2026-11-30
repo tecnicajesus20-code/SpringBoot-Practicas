@@ -13,7 +13,7 @@ import org.slf4j.LoggerFactory;
 //   @EnableAutoConfiguration	Permite que Spring Boot configure automáticamente componentes según las dependencias disponibles.
 //   @ComponentScan	Busca componentes administrados por Spring en el paquete de la clase principal y sus subpaquetes.
 @SpringBootApplication
-public class DemoApplication {
+public class    DemoApplication {
 
     private static final Logger logger = LoggerFactory.getLogger(DemoApplication.class);
 
